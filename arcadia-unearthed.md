@@ -59,6 +59,11 @@ Dig in any direction and leave your own holes, slopes and trenches. What you dig
 
 Buy, place, move and upgrade machines. Each level has its own set, from desert diggers and jungle rigs to lake pumps.
 
+<div class="game-grid">
+  <a class="game-shot" href="{{ '/assets/img/unearthed/machine-desert.jpg' | relative_url }}"><img src="{{ '/assets/img/unearthed/machine-desert.jpg' | relative_url }}" alt="A yellow bucket-wheel excavator digging in the desert" loading="lazy"></a>
+  <a class="game-shot" href="{{ '/assets/img/unearthed/machine-jungle.jpg' | relative_url }}"><img src="{{ '/assets/img/unearthed/machine-jungle.jpg' | relative_url }}" alt="A long-reach excavator digging in the jungle" loading="lazy"></a>
+</div>
+
 ### Lost Civilizations
 
 Every level has its own people and its own mystery. Meet a storyteller at their stall by your camp, then piece together the rest from notes and artifacts.
