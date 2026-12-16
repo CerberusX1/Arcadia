@@ -13,6 +13,16 @@ Discover our custom modlists, explore new worlds, find helpful resources, and be
 
 ---
 
+## Our Own Game: Arcadia Unearthed
+
+**Coming Soon to Windows and Linux**
+
+A relaxed excavation game made for the Arcadia community. Dig up buried sites, set up your machines and uncover the stories of lost civilizations, alone or with friends.
+
+[Discover Arcadia Unearthed →]({{ '/arcadia-unearthed/' | relative_url }})
+
+---
+
 ## Explore Our Modlists
 
 ### Arcadia Everwild
