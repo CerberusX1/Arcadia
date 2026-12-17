@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Home
+image: /assets/img/unearthed/keyart.jpg
 ---
 
 # Welcome to Arcadia
@@ -16,6 +17,8 @@ Discover our custom modlists, explore new worlds, find helpful resources, and be
 ## Our Own Game: Arcadia Unearthed
 
 **Coming Soon to Windows and Linux**
+
+<a href="{{ '/arcadia-unearthed/' | relative_url }}"><img class="modlist-banner" style="max-width: 420px" src="{{ '/assets/img/unearthed/keyart.jpg' | relative_url }}" alt="Arcadia Unearthed key art: the game's logo above a sunlit desert temple" loading="lazy"></a>
 
 A relaxed excavation game made for the Arcadia community. Dig up buried sites, set up your machines and uncover the stories of lost civilizations, alone or with friends.
 

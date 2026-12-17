@@ -2,7 +2,7 @@
 layout: default
 title: Arcadia Unearthed
 description: A relaxed first-person excavation game for Windows and Linux. Dig up buried sites, build up your camp and uncover the stories of lost civilizations. Coming soon.
-image: /assets/img/unearthed/oasis.jpg
+image: /assets/img/unearthed/keyart.jpg
 ---
 
 <p class="soon-banner">Coming Soon</p>
@@ -13,7 +13,7 @@ image: /assets/img/unearthed/oasis.jpg
 
 ### Dig Deep. Uncover What Was Left Behind.
 
-<img class="modlist-banner" src="{{ '/assets/img/unearthed/oasis.jpg' | relative_url }}" alt="A desert oasis with palm trees and the camp tent in the distance">
+<img class="modlist-banner" src="{{ '/assets/img/unearthed/keyart.jpg' | relative_url }}" alt="Arcadia Unearthed key art: the game's logo above a sunlit desert temple, with a hat, satchel and shovel resting in the sand">
 
 **Arcadia Unearthed is our own game: a relaxed excavation adventure for PC, made for the Arcadia community.**
 
