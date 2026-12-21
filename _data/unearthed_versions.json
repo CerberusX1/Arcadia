@@ -1,0 +1,59 @@
+[
+  {
+    "name": "Alpha V0.0.0.6b",
+    "id": "alpha-v0-0-0-6b",
+    "date": "2026-12-17",
+    "change_count": 6,
+    "highlights": [
+      "New Arcadia launcher: install once, and it keeps the game and itself up to date.",
+      "The launcher checks that your PC has what the game needs (64-bit Windows 10/11, DirectX 12, Visual C++ runtime) and installs what is missing.",
+      "The game only starts when you press Play."
+    ],
+    "changes": "- New Arcadia launcher: install once, and it keeps the game and itself up to date.\n- The launcher checks that your PC has what the game needs (64-bit Windows 10/11, DirectX 12, Visual C++ runtime) and installs what is missing.\n- The game only starts when you press Play.\n- First start: the launcher tests your PC and sets the graphics for it. Change them any time under Options in the launcher (or in the game under Options > Graphics).\n- The graphics screen that opened before the game is gone; everything it had is now in the launcher's Options.\n- \"What's new\" in the launcher shows the changes of the latest update."
+  },
+  {
+    "name": "Alpha V0.0.0.6",
+    "id": "alpha-v0-0-0-6",
+    "date": "2026-12-17",
+    "change_count": 1,
+    "highlights": [
+      "First version for the new tester setup. Same game as 0.0.0.5b."
+    ],
+    "changes": "- First version for the new tester setup. Same game as 0.0.0.5b."
+  },
+  {
+    "name": "Alpha V0.0.0.5b",
+    "id": "alpha-v0-0-0-5b",
+    "date": "2026-12-17",
+    "change_count": 3,
+    "highlights": [
+      "First start of the game: setup pages for gameplay, keys, audio and picture, each with OK. They can be opened again under Options > Gameplay.",
+      "Speaker setups: same as Windows, mono, stereo, headphones (3D), surround 4.0, 5.1 and 7.1, with a speaker test. Also under Options > Audio.",
+      "Brightness setting (new) next to gamma on the picture page."
+    ],
+    "changes": "- First start of the game: setup pages for gameplay, keys, audio and picture, each with OK. They can be opened again under Options > Gameplay.\n- Speaker setups: same as Windows, mono, stereo, headphones (3D), surround 4.0, 5.1 and 7.1, with a speaker test. Also under Options > Audio.\n- Brightness setting (new) next to gamma on the picture page."
+  },
+  {
+    "name": "Alpha V0.0.0.5a",
+    "id": "alpha-v0-0-0-5a",
+    "date": "2026-12-17",
+    "change_count": 2,
+    "highlights": [
+      "New upgrade \"Sharper tools\" on the laptop: fewer hits to break blocks. Machines get \"Sharper digger blades\".",
+      "Options > Gameplay > \"Interact with\": the E key or a mouse click. With the click, talking and using things no longer swings your tool."
+    ],
+    "changes": "- New upgrade \"Sharper tools\" on the laptop: fewer hits to break blocks. Machines get \"Sharper digger blades\".\n- Options > Gameplay > \"Interact with\": the E key or a mouse click. With the click, talking and using things no longer swings your tool."
+  },
+  {
+    "name": "Alpha V0.0.0.5",
+    "id": "alpha-v0-0-0-5",
+    "date": "2026-12-17",
+    "change_count": 7,
+    "highlights": [
+      "Level 4, The Deepcarved Halls: a mountain dig site with a temple inside, boulders that break, grass, earth, gravel and rock. Storyteller Vexa.",
+      "Level 5, The Frostbound Archive: ice in the snow (break it with the pickaxe), snowballs that burst, snowmen you can build. Storyteller Kirra.",
+      "Levels 4 and 5 have their puzzles, temples with treasure, ruins, notes and lore objects."
+    ],
+    "changes": "- Level 4, The Deepcarved Halls: a mountain dig site with a temple inside, boulders that break, grass, earth, gravel and rock. Storyteller Vexa.\n- Level 5, The Frostbound Archive: ice in the snow (break it with the pickaxe), snowballs that burst, snowmen you can build. Storyteller Kirra.\n- Levels 4 and 5 have their puzzles, temples with treasure, ruins, notes and lore objects.\n- Puzzles are easier to follow: after each one you get a direction, a mark on the map and a note in the notebook.\n- Co-op: notes, lore objects and treasures found by anyone count for everyone. A friend who loses the connection gets back in by itself.\n- Fixed: monkeys jumping back while running, the green square around the lake on level 3, the game opening in the wrong resolution after the launcher.\n- Smoother co-op: other players' hair is only drawn close by."
+  }
+]

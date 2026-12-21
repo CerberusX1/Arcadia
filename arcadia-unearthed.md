@@ -5,6 +5,8 @@ description: A relaxed first-person excavation game for Windows and Linux. Dig u
 image: /assets/img/unearthed/keyart.jpg
 ---
 
+{% include unearthed-nav.html %}
+
 <p class="soon-banner">Coming Soon</p>
 
 > **In development:** Arcadia Unearthed is still being made. Everything on this page, including features, levels, pictures, controls and system requirements, may change in the future.
@@ -33,7 +35,15 @@ There is no combat. It's just you, your shovel, and a very big hole. Bring frien
 - **Controls:** Keyboard and mouse, or controller
 - **Engine:** Unreal Engine 5
 
-[Join our Discord for news](https://discord.gg/3UaP8ssBSv) · [System requirements](#system-requirements)
+[Join our Discord for news](https://discord.gg/3UaP8ssBSv) · [What's new](#whats-new) · [System requirements](#system-requirements)
+
+---
+
+## What's New
+
+*From the closed alpha. Things may change in the future.*
+
+{% include unearthed-latest.html %}
 
 ---
 

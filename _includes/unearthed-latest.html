@@ -1,0 +1,17 @@
+{% assign latest = site.data.unearthed_versions | first %}
+{% assign more = latest.change_count | minus: latest.highlights.size %}
+<div class="version version-latest">
+<div class="version-head">
+<h3>{{ latest.name }}</h3>
+<span class="version-badge">Latest</span>
+<span class="version-meta"><time datetime="{{ latest.date }}">{{ latest.date | date: "%-d %B %Y" }}</time></span>
+</div>
+<div class="version-body">
+<ul>
+{% for change in latest.highlights %}<li>{{ change | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
+{% endfor %}
+</ul>
+{% if more > 0 %}<p class="version-more">and {{ more }} more {% if more == 1 %}change{% else %}changes{% endif %}</p>{% endif %}
+</div>
+</div>
+<p><a class="game-button" href="{{ '/arcadia-unearthed/whats-new/' | relative_url }}">See what's new in every version</a></p>
