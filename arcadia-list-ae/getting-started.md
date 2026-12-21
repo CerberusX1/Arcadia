@@ -1,7 +1,7 @@
 ---
 layout: modlist
 modlist: arcadia-list-ae
-title: The Arcadia List AE: Getting Started
+title: "The Arcadia List AE: Getting Started"
 ---
 
 # The Arcadia List AE: Getting Started Guide

@@ -1,7 +1,7 @@
 ---
 layout: modlist
 modlist: sands
-title: Arcadia Sands: Survival Guide
+title: "Arcadia Sands: Survival Guide"
 ---
 
 # Arcadia Sands Survival Profile Guide

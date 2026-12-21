@@ -1,7 +1,7 @@
 ---
 layout: modlist
 modlist: dreadfall
-title: Dreadfall: Troubleshooting
+title: "Dreadfall: Troubleshooting"
 ---
 
 # Dreadfall Troubleshooting

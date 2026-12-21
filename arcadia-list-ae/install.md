@@ -1,7 +1,7 @@
 ---
 layout: modlist
 modlist: arcadia-list-ae
-title: The Arcadia List AE: Install
+title: "The Arcadia List AE: Install"
 ---
 
 # Installing The Arcadia List AE

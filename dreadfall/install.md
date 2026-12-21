@@ -1,7 +1,7 @@
 ---
 layout: modlist
 modlist: dreadfall
-title: Dreadfall: Install
+title: "Dreadfall: Install"
 ---
 
 # Installing Dreadfall

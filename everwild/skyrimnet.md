@@ -1,7 +1,7 @@
 ---
 layout: modlist
 modlist: everwild
-title: Everwild: SkyrimNet
+title: "Everwild: SkyrimNet"
 ---
 
 # SkyrimNet (AI NPCs)

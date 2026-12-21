@@ -1,7 +1,7 @@
 ---
 layout: modlist
 modlist: everwild
-title: Everwild: Troubleshooting
+title: "Everwild: Troubleshooting"
 ---
 
 # Everwild Troubleshooting

@@ -1,7 +1,7 @@
 ---
 layout: modlist
 modlist: dreadfall
-title: Dreadfall: Getting Started
+title: "Dreadfall: Getting Started"
 ---
 
 # Fallout 4 Dreadfall: Getting Started Guide

@@ -1,7 +1,7 @@
 ---
 layout: modlist
 modlist: arcadia-list-ae
-title: The Arcadia List AE: Troubleshooting
+title: "The Arcadia List AE: Troubleshooting"
 ---
 
 # The Arcadia List AE Troubleshooting

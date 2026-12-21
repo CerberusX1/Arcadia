@@ -1,7 +1,7 @@
 ---
 layout: modlist
 modlist: sands
-title: Arcadia Sands: Troubleshooting
+title: "Arcadia Sands: Troubleshooting"
 ---
 
 # Arcadia Sands Troubleshooting

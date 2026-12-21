@@ -1,7 +1,7 @@
 ---
 layout: modlist
 modlist: sands
-title: Arcadia Sands: Getting Started
+title: "Arcadia Sands: Getting Started"
 ---
 
 # Arcadia Sands — Getting Started Guide

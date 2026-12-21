@@ -1,7 +1,7 @@
 ---
 layout: modlist
 modlist: everwild
-title: Everwild: Getting Started
+title: "Everwild: Getting Started"
 ---
 
 # Arcadia Everwild

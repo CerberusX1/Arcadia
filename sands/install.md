@@ -1,7 +1,7 @@
 ---
 layout: modlist
 modlist: sands
-title: Arcadia Sands: Install
+title: "Arcadia Sands: Install"
 ---
 
 # Installing Arcadia Sands

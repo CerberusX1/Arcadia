@@ -1,7 +1,7 @@
 ---
 layout: modlist
 modlist: everwild
-title: Everwild: Install
+title: "Everwild: Install"
 ---
 
 # Installing Everwild
