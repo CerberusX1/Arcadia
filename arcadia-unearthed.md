@@ -1,15 +1,15 @@
 ---
 layout: default
 title: Arcadia Unearthed
-description: A relaxed first-person excavation game for Windows and Linux. Dig up buried sites, build up your camp and uncover the stories of lost civilizations. Coming soon.
+description: A relaxed first-person excavation game for Windows and Linux. Dig up buried sites, build up your camp and uncover the stories of lost civilizations. Out now on itch.io.
 image: /assets/img/unearthed/keyart.jpg
 ---
 
 {% include unearthed-nav.html %}
 
-<p class="soon-banner">Coming Soon</p>
+<p class="soon-banner"><a href="https://cerberusx1.itch.io/arcadia-unearthed">Out Now on itch.io</a></p>
 
-> **In development:** Arcadia Unearthed is still being made. Everything on this page, including features, levels, pictures, controls and system requirements, may change in the future.
+> **Still growing:** Arcadia Unearthed is out now and still being updated. Everything on this page, including features, levels, pictures, controls and system requirements, may change in future updates.
 
 # Arcadia Unearthed
 
@@ -27,7 +27,7 @@ There is no combat. It's just you, your shovel, and a very big hole. Bring frien
 
 ## At a Glance
 
-- **Status:** Coming soon, currently in closed alpha testing
+- **Status:** Out now on [itch.io](https://cerberusx1.itch.io/arcadia-unearthed)
 - **Platforms:** Windows and Linux
 - **Genre:** Excavation, exploration and puzzles
 - **Players:** Single-player, or online and LAN co-op for up to 4
@@ -135,7 +135,7 @@ More levels are in the works. Levels and pictures may change in the future.
 
 ## System Requirements
 
-These are early estimates and may change in the future, because the game is still in development.
+These are early estimates and may change in the future, because the game is still being updated.
 
 ### Windows
 
@@ -189,9 +189,9 @@ Default controls may change in the future. Keyboard and mouse controls can be ch
 
 ## Questions
 
-**When does it come out?** There is no release date yet. News will be posted on our Discord first.
+**Is it out?** Yes. You can get it on [itch.io](https://cerberusx1.itch.io/arcadia-unearthed).
 
-**Can I play it now?** Not yet. The game is in a closed alpha with a small group of testers.
+**How do I play it?** Buy it on itch.io, then download the installer and run it. News about updates is posted on our Discord first.
 
 **Is there combat?** No. Nothing in the game is out to get you.
 
@@ -205,4 +205,4 @@ Created by **CerberusX1**. Thank you to our testers, **Purplefox** and **Kitty**
 
 ---
 
-**Coming soon.** [Join the Arcadia Discord](https://discord.gg/3UaP8ssBSv) to follow along.
+**Out now.** [Get Arcadia Unearthed on itch.io](https://cerberusx1.itch.io/arcadia-unearthed), and [join the Arcadia Discord](https://discord.gg/3UaP8ssBSv) to follow along.

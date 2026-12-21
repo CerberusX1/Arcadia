@@ -13,7 +13,7 @@ image: /assets/img/unearthed/keyart.jpg
 
 ### Every version of Arcadia Unearthed, and what changed in it.
 
-> **In development:** Arcadia Unearthed is coming soon and is in a closed alpha with a small group of testers. Everything listed here may change in the future.
+> **Still growing:** Arcadia Unearthed is out now on [itch.io](https://cerberusx1.itch.io/arcadia-unearthed) and still being updated. Everything listed here may change in future updates.
 
 <nav class="version-jump" aria-label="Jump to a version">
 <span>Jump to a version:</span>

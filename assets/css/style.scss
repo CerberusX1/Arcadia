@@ -280,6 +280,8 @@ section .soon-banner {
   text-align: center;
   text-transform: uppercase;
 }
+section .soon-banner a { color: var(--gold); text-decoration: none; }
+section .soon-banner a:hover { color: #fff; }
 .game-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; margin: 1.5rem 0; }
 .game-shot { display: block; margin: 0; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; background: rgba(0, 0, 0, 0.35); }
 a.game-shot:hover { border-color: var(--neon); }
