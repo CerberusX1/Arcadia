@@ -4,7 +4,7 @@ Run from the repository folder:   py _tools/update_whats_new.py
 If the changelog is somewhere else: py _tools/update_whats_new.py "path/to/CHANGELOG.md"
 
 The changelog is only read, never changed. Every "## Alpha V<version> (<date>)" section becomes one
-version on the website. Entries with a web link, email address or file-sharing service are left out
+version on the website; a section headed "(not released yet)" is skipped until it gets a date. Entries with a web link, email address or file-sharing service are left out
 (the website is public) and listed on screen.
 """
 
@@ -19,6 +19,7 @@ OUTPUT = Path(__file__).resolve().parent.parent / "_data" / "unearthed_versions.
 HIGHLIGHTS = 3  # how many changes of the newest version the game page shows
 
 VERSION_HEADING = re.compile(r"^## (Alpha|Beta)? ?V(\d+(?:\.\d+)+)([a-z]?) \((\d{4}-\d{2}-\d{2})\)$", re.I)
+UNRELEASED = re.compile(r"\((?:not released|unreleased|in progress)", re.I)
 PRIVATE = re.compile(
     r"https?://|www\.|[\w.+-]+@[\w-]+\.\w+|google drive|onedrive|dropbox|\bgist\b|cloudflare|\b[\w-]+\.(?:com|net|org|io|gg)\b", re.I
 )
@@ -41,6 +42,9 @@ def read_versions(text):
     for number, line in enumerate(text.splitlines(), 1):
         line = line.rstrip()
         if line.startswith("## "):
+            if UNRELEASED.search(line):  # a version still being made: left off the website until it has a date
+                sections.append(None)
+                continue
             match = VERSION_HEADING.match(line)
             if not match:
                 sys.exit(f'Stopped, nothing changed. Line {number} is not like "## Alpha V0.0.0.6b (2026-12-17)":\n  {line}')
@@ -52,9 +56,10 @@ def read_versions(text):
             name = line[3:line.rindex(" (")]
             order = (tuple(int(n) for n in numbers.split(".")), letter.lower())
             sections.append({"name": name, "date": day, "order": order, "lines": []})
-        elif sections:  # text above the first version is a note for the developers
+        elif sections and sections[-1] is not None:  # text above the first version is a note for the developers
             sections[-1]["lines"].append(line)
 
+    sections = [s for s in sections if s is not None]
     versions, notes = [], []
     for section in sections:
         kept = []
