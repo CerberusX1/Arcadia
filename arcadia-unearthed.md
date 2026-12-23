@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Arcadia Unearthed
-description: A relaxed first-person excavation game for Windows. Dig up buried sites, build up your camp and uncover the stories of lost civilizations. Out now on itch.io.
+description: A relaxed first-person excavation game for Windows and Linux. Dig up buried sites, build up your camp and uncover the stories of lost civilizations. Out now on itch.io.
 image: /assets/img/unearthed/keyart.jpg
 ---
 
@@ -28,7 +28,7 @@ There is no combat. It's just you, your shovel, and a very big hole. Bring frien
 ## At a Glance
 
 - **Status:** Out now on [itch.io](https://cerberusx1.itch.io/arcadia-unearthed)
-- **Platforms:** Windows
+- **Platforms:** Windows and Linux
 - **Genre:** Excavation, exploration and puzzles
 - **Players:** Single-player, or online and LAN co-op for up to 4
 - **View:** First or third person
@@ -149,6 +149,19 @@ These are early estimates and may change in the future, because the game is stil
 | **Storage** | 8 GB free | 8 GB free, on an SSD |
 | **Aimed at** | 1080p, Low preset, with upscaling | 1080p, High preset |
 
+### Linux
+
+| | Minimum | Recommended |
+|---|---|---|
+| **System** | 64-bit distribution such as Ubuntu 22.04 or newer | Current 64-bit distribution such as Ubuntu 24.04 |
+| **Processor** | Intel Core i5-8400 or AMD Ryzen 5 2600 | Intel Core i5-12400 or AMD Ryzen 5 5600 |
+| **Memory** | 12 GB RAM | 16 GB RAM |
+| **Graphics** | NVIDIA GTX 1060 6 GB or AMD RX 580 8 GB | NVIDIA RTX 3060 12 GB or AMD RX 6700 XT |
+| **Graphics API** | Vulkan 1.3 | Vulkan 1.3 |
+| **Driver** | NVIDIA 570 or Mesa 24.2.8, or newer | Latest NVIDIA driver, or Mesa 25 or newer |
+| **Storage** | 8 GB free | 8 GB free, on an SSD |
+| **Aimed at** | 1080p, Low preset, with upscaling | 1080p, High preset |
+
 Online co-op needs an internet connection. Ray tracing is optional and needs a graphics card that supports it.
 
 ### Made to Scale
@@ -182,7 +195,7 @@ Default controls may change in the future. Keyboard and mouse controls can be ch
 
 **Is there combat?** No. Nothing in the game is out to get you.
 
-**Is there a Linux, Mac or console version?** Not yet. Right now the game is for Windows only.
+**Will it come to Mac or consoles?** Windows and Linux are the only platforms planned for now.
 
 ---
 
