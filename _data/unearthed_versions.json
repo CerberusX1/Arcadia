@@ -1,5 +1,16 @@
 [
   {
+    "name": "Alpha V0.0.0.8a",
+    "id": "alpha-v0-0-0-8a",
+    "date": "2026-12-22",
+    "change_count": 2,
+    "highlights": [
+      "The Hollowtide Grotto: the ground in front of the cave entrance was missing, so you could see and fall through the island. The entrance is whole now, and a ramp leads down into the caves and back out.",
+      "The Hollowtide Grotto: dead trees no longer float above the island and the sea."
+    ],
+    "changes": "- The Hollowtide Grotto: the ground in front of the cave entrance was missing, so you could see and fall through the island. The entrance is whole now, and a ramp leads down into the caves and back out.\n- The Hollowtide Grotto: dead trees no longer float above the island and the sea."
+  },
+  {
     "name": "Alpha V0.0.0.8",
     "id": "alpha-v0-0-0-8",
     "date": "2026-12-22",
