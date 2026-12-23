@@ -14,7 +14,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
-DEFAULT_CHANGELOG = Path.home() / "Documents/Unreal Projects/ArcadiaUnearthed/CHANGELOG.md"
+DEFAULT_CHANGELOG = Path("E:/Unreal Projects/ArcadiaUnearthed/CHANGELOG.md")      # project moved to E: 2026-12-22
 OUTPUT = Path(__file__).resolve().parent.parent / "_data" / "unearthed_versions.json"
 HIGHLIGHTS = 3  # how many changes of the newest version the game page shows
 
