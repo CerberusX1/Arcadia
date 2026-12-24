@@ -1,5 +1,17 @@
 [
   {
+    "name": "Alpha V0.0.0.8b",
+    "id": "alpha-v0-0-0-8b",
+    "date": "2026-12-23",
+    "change_count": 8,
+    "highlights": [
+      "New look for the text on screen: money, your load, the tools, the \"press a key\" hints, messages, subtitles and the goals panel. With a controller the hints show controller buttons.",
+      "When you carry nothing, the load display is gone. It only shows up when you have something, with what it is.",
+      "New fishing screen: a round line-tension meter, how far the fish is reeled in, and a proper card for your catch with its size, weight and value."
+    ],
+    "changes": "- New look for the text on screen: money, your load, the tools, the \"press a key\" hints, messages, subtitles and the goals panel. With a controller the hints show controller buttons.\n- When you carry nothing, the load display is gone. It only shows up when you have something, with what it is.\n- New fishing screen: a round line-tension meter, how far the fish is reeled in, and a proper card for your catch with its size, weight and value.\n- More things to find and sell lie around every level, and new ones turn up one at a time while you play.\n- Animals are now the same for everyone in a co-op game: you see the same ones in the same place. Everyone needs this version.\n- Your own shadow has a head now.\n- Your arms and tool no longer block your own flashlight.\n- Fixed: invisible cacti, plants and rocks you could bump into or stand on. With lower plant settings some were not drawn but were still solid."
+  },
+  {
     "name": "Alpha V0.0.0.8a",
     "id": "alpha-v0-0-0-8a",
     "date": "2026-12-22",
