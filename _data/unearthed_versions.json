@@ -1,5 +1,17 @@
 [
   {
+    "name": "Alpha V0.0.0.8d",
+    "id": "alpha-v0-0-0-8d",
+    "date": "2026-12-23",
+    "change_count": 8,
+    "highlights": [
+      "New on the map: measure distances! Press R (controller: X) or the button in the corner of the map, set a point and move the pointer. You see how far it is and in which direction, in the same words the clues use, and a circle shows every place that is just as far away. It snaps to things on the map, and you can chain up to 12 points.",
+      "New on the map: your own markers. Click the map (controller: A) to set one and click it again to take it away, up to five on every level. They are saved, and your compass points to them and shows how far away they are.",
+      "Co-op: with shared money everyone sees everyone's markers. When each player has their own money and tent, your markers stay private until you share them: point at one on the map and press F (controller: click the right stick)."
+    ],
+    "changes": "- New on the map: measure distances! Press R (controller: X) or the button in the corner of the map, set a point and move the pointer. You see how far it is and in which direction, in the same words the clues use, and a circle shows every place that is just as far away. It snaps to things on the map, and you can chain up to 12 points.\n- New on the map: your own markers. Click the map (controller: A) to set one and click it again to take it away, up to five on every level. They are saved, and your compass points to them and shows how far away they are.\n- Co-op: with shared money everyone sees everyone's markers. When each player has their own money and tent, your markers stay private until you share them: point at one on the map and press F (controller: click the right stick).\n- Co-op: hidden puzzles are now the same for everybody while they are being solved. You see every move another player makes, and the game tells you who is working on it. Somebody who joins later finds the puzzle as it stands.\n- The three water columns of the hidden puzzles no longer have black patches on their stone.\n- You can now see the water in those three columns, and after every pour the game tells you how much is in each one and how much you need.\n- Co-op: the flashlight of other players now looks just like your own.\n- Everyone in a co-op game needs this version."
+  },
+  {
     "name": "Alpha V0.0.0.8c",
     "id": "alpha-v0-0-0-8c",
     "date": "2026-12-23",
