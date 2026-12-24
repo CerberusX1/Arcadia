@@ -1,5 +1,17 @@
 [
   {
+    "name": "Alpha V0.0.0.8c",
+    "id": "alpha-v0-0-0-8c",
+    "date": "2026-12-23",
+    "change_count": 13,
+    "highlights": [
+      "Directions are more exact: people, clues and the message board now say \"east-south-east\" instead of just \"east\", and give the distance to the nearest 10 metres. The compass shows the same directions.",
+      "Co-op: a joining player's game now waits for the ground to arrive before it places the things to find, and looks again for a place if some could not be put down.",
+      "Inventory! Press I (on a controller: RB for the journal, then Y) to see every fish you carry and every fish in your tanks, with its size, weight and price. Sell it, move it to a tank or let it go from there. Your finds have a page there too."
+    ],
+    "changes": "- Directions are more exact: people, clues and the message board now say \"east-south-east\" instead of just \"east\", and give the distance to the nearest 10 metres. The compass shows the same directions.\n- Co-op: a joining player's game now waits for the ground to arrive before it places the things to find, and looks again for a place if some could not be put down.\n- Inventory! Press I (on a controller: RB for the journal, then Y) to see every fish you carry and every fish in your tanks, with its size, weight and price. Sell it, move it to a tank or let it go from there. Your finds have a page there too.\n- A caught fish now lies in your hands instead of floating far in front of you. Bring it nearer or hold it further away with the mouse wheel or the D-pad; the game remembers it. The card with its size and weight sits lower on the screen.\n- Fish tanks: clear glass and real-looking water, with ripples on top, moving light on the sand, rising bubbles and a lamp.\n- Fish tanks tell you which fish can live in them, how big they may be and where to catch them: in the tent shop (rest the mouse on a tank) and when you look at a tank in your tent.\n- Co-op: you now see the furniture and fish tanks the other players put in the tent when you play with shared money. Before, everyone only saw their own. The fish in the tanks show up for everybody as well.\n- Turn furniture freely: hold Q or E to turn it smoothly, use the wheel for steps of 15 degrees or Shift and the wheel for 1 degree. R tips it over in another direction, Z stands it up again.\n- Controller: looking around with the right stick is smooth and has the same speed at every frame rate. In photo mode, up on the right stick now looks up. There is a new \"Controller look speed\" setting under Options > Gameplay.\n- Controller: RB opens the journal. LB and RB no longer switch tools; the D-pad does. D-pad down empties your hands, and pressing it again takes the ground tamper if you own it.\n- The menu music waits for the main menu, so it no longer plays over the trailer.\n- Fixed: the game could keep running in the background for a minute after you left it, which also stopped the launcher from updating.\n- Fixed: ropes of the canopy in front of the tent went through the tent wall."
+  },
+  {
     "name": "Alpha V0.0.0.8b",
     "id": "alpha-v0-0-0-8b",
     "date": "2026-12-23",
