@@ -1,5 +1,17 @@
 [
   {
+    "name": "Alpha V0.0.0.8e",
+    "id": "alpha-v0-0-0-8e",
+    "date": "2026-12-23",
+    "change_count": 13,
+    "highlights": [
+      "Co-op: going on to the next level at the end of a level works again. Before, everybody ended up in the main menu.",
+      "Falling hurts now! Small drops are fine, longer ones cost health, and from about 12 metres down you wake up back at the start. Health comes back slowly after a fall. A digger you were carrying goes back to where it stood.",
+      "No more straight shafts down to the temple: the ground only goes deeper where a slanted way leads down to it. Use the stairs or dig your own path, both work. If it gets too steep, the game tells you."
+    ],
+    "changes": "- Co-op: going on to the next level at the end of a level works again. Before, everybody ended up in the main menu.\n- Falling hurts now! Small drops are fine, longer ones cost health, and from about 12 metres down you wake up back at the start. Health comes back slowly after a fall. A digger you were carrying goes back to where it stood.\n- No more straight shafts down to the temple: the ground only goes deeper where a slanted way leads down to it. Use the stairs or dig your own path, both work. If it gets too steep, the game tells you.\n- Diggers now cut a slope you can walk down instead of a pit with straight walls, and the more depth you buy, the longer that slope gets.\n- The inventory has its own screen: press Tab, or LB on a controller. Everything you carry has a picture, with its worth and what you can do with it next to it.\n- New salt-water tanks with coral, live rock and pale sand: Small Reef Tank, Reef Tank and Grand Reef Tank. They are for the sardines, mackerel and red snappers of the island.\n- Fish tanks: sand and pebbles now cover the whole floor of the tank instead of only showing at the glass.\n- The island: the sea and the flooded caves can no longer be scooped up with the bucket (and are no longer called a lake). A sea that had been scooped lower is back at its old height.\n- The island: the cave walls are real rock now. You and every digger can break through them, and the diggers cut a tunnel straight ahead of themselves. Only the rock around water, old chambers and just under the surface stays too hard.\n- The pickaxe is held the right way round: you strike with the point, not the flat side.\n- Hair colours work again.\n- Co-op: a portable drop-off or work light can only be picked up by one player at a time. Everyone else sees who is moving it, and it can no longer be sold twice.\n- Everyone in a co-op game needs this version."
+  },
+  {
     "name": "Alpha V0.0.0.8d",
     "id": "alpha-v0-0-0-8d",
     "date": "2026-12-23",
