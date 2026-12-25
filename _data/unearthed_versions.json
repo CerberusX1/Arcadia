@@ -1,5 +1,17 @@
 [
   {
+    "name": "Beta V0.0.1.0",
+    "id": "beta-v0-0-1-0",
+    "date": "2026-12-25",
+    "change_count": 14,
+    "highlights": [
+      "Arcadia Unearthed is in BETA now! Thank you to everyone who played, tested and reported during the alpha.",
+      "A whole new place to explore, level 7: The Thornveil Wilds! An old autumn forest behind a wall of thorns, with wooden bridges over a brook, a pond to fish in and the empty village of the Brannoc. Deer, foxes and crows live between the trees. Finish the island to get there, or pick it in the level select.",
+      "Under the oldest hill of the forest lies the Lantern Hall. Its door has a puzzle of its own, and behind it waits the great stag Harrowen."
+    ],
+    "changes": "- Arcadia Unearthed is in BETA now! Thank you to everyone who played, tested and reported during the alpha.\n- A whole new place to explore, level 7: The Thornveil Wilds! An old autumn forest behind a wall of thorns, with wooden bridges over a brook, a pond to fish in and the empty village of the Brannoc. Deer, foxes and crows live between the trees. Finish the island to get there, or pick it in the level select.\n- Under the oldest hill of the forest lies the Lantern Hall. Its door has a puzzle of its own, and behind it waits the great stag Harrowen.\n- The forest has its own story with five notes and six objects, three new hidden puzzles, a hidden temple, two new treasures and its own reward digger: the Briarback Ripper.\n- Maud Underbriar, a badger who keeps a tidy stall and a warm kettle, tells you about the forest and has missions for you.\n- Someone lives on the island now: Bosco Saltusk, an old elephant and harbor keeper who never forgets a story. Bosco sits at a stall in front of the tent, tells you the tale of Captain Varrow and the Gull's Wager, and has missions for the island, like the characters on the other levels.\n- Every character talks now! Griff, Lexi, Sky, Vexa, Kirra, Bosco and Maud speak their whole story, all of their missions and their answers out loud, each with their own voice.\n- Vexa has a voice for the first time, and Kirra now tells the whole story instead of only the beginning.\n- Only the answers that tell you a distance and a direction are still text, because they change with where you are.\n- All new music: the main menu and all seven levels have their own new track, and the trailer at the start plays to the new music too.\n- More than fifty new sounds: machines, menus, the laptop, the camp, the weather, water, day and night in the mountains and in the snow.\n- New slider in Options, Audio: Music Bass. The middle (100 %) is the music as it was made. Turn it down if your speakers are small and rattle, or up to 200 % if you want more. It changes only the music.\n- Every page in Options (Gameplay, Audio, Graphics, Controls) has a \"Reset to default\" button at the bottom. It resets only that page and asks for a second press first.\n- The laptop has a completely new screen. It is much bigger, shows a picture of the level you are on, and every machine, upgrade and tent item has its own picture. The programs are on the left, so you can switch without going back to the desktop, and whatever you point at is shown large with everything about it. Bars show how far each upgrade is. Prices and upgrades are the same as before."
+  },
+  {
     "name": "Alpha V0.0.0.9",
     "id": "alpha-v0-0-0-9",
     "date": "2026-12-24",

@@ -17,7 +17,7 @@ image: /assets/img/unearthed/keyart.jpg
 
 <nav class="version-jump" aria-label="Jump to a version">
 <span>Jump to a version:</span>
-{% for v in versions %}<a href="#{{ v.id }}">{{ v.name | remove_first: "Alpha " }}{% if forloop.first %} (latest){% endif %}</a>
+{% for v in versions %}<a href="#{{ v.id }}">{{ v.name | remove_first: "Alpha " | remove_first: "Beta " }}{% if forloop.first %} (latest){% endif %}</a>
 {% endfor %}
 </nav>
 
