@@ -1,5 +1,17 @@
 [
   {
+    "name": "Beta V0.0.1.1",
+    "id": "beta-v0-0-1-1",
+    "date": "2026-12-25",
+    "change_count": 14,
+    "highlights": [
+      "A whole new place to explore, level 8: The Mirelight Fen! A misty swamp of cypress trees, dark water, reeds and water lilies, with boardwalks and rope bridges to the empty stilt town of the Osmere. Fireflies come out at night, frogs sit on the banks and dragonflies hunt over the water. Finish the forest to get there, or pick it in the level select.",
+      "A temple lies in the peat under the dig site, and it sinks a little deeper every year. Its door has a puzzle of its own, and behind it waits a god who has never been in a hurry.",
+      "The fen has its own story with five notes and six objects, three new hidden puzzles, a hidden temple, two new treasures and its own reward digger: the Peatjaw Dredger."
+    ],
+    "changes": "- A whole new place to explore, level 8: The Mirelight Fen! A misty swamp of cypress trees, dark water, reeds and water lilies, with boardwalks and rope bridges to the empty stilt town of the Osmere. Fireflies come out at night, frogs sit on the banks and dragonflies hunt over the water. Finish the forest to get there, or pick it in the level select.\n- A temple lies in the peat under the dig site, and it sinks a little deeper every year. Its door has a puzzle of its own, and behind it waits a god who has never been in a hurry.\n- The fen has its own story with five notes and six objects, three new hidden puzzles, a hidden temple, two new treasures and its own reward digger: the Peatjaw Dredger.\n- Remy Mudgrin, an alligator who runs a ferryman's kitchen, tells you about the fen out loud and has missions for you.\n- Four new fish live in the fen: the brown bullhead, the bowfin, the spotted gar and the European eel. You can fish wherever the water is deep enough, and keep them in the Lake Tank and the Grand Show Tank.\n- The fen has its own music and its own sounds by day and by night.\n- Your tent is brand new: heavy canvas with real folds, sewn seams, laced corners and rope lines on wooden stakes, held up by a dark timber frame. The windows have proper sewn frames with fly net you can look through, no light shines through the edges any more, and a fitted canopy hangs over the door.\n- The furniture in it is new too: a dark wood desk with a leather top and brass fittings, a sturdy field laptop, and a matching bookshelf with old books for your finds.\n- The tent on the island has its two hanging lanterns now, so it is no longer dark in there.\n- Light snowfall in the mountains and the snow level has a sound of its own now.\n- Buttons click again: the laptop, the level select, the multiplayer menu, the map tools, the first-start setup, photo mode and turning things you place now make a sound when you press them. Going back has its own sound.\n- The Briarback Ripper, the reward digger of the forest, has its own picture on the laptop now.\n- Forest: beehive stands, the tally boards and some planks in the houses and the Lantern Hall no longer have sides you can see through.\n- The main menu says \"Level Select (Beta)\" now."
+  },
+  {
     "name": "Beta V0.0.1.0",
     "id": "beta-v0-0-1-0",
     "date": "2026-12-25",
