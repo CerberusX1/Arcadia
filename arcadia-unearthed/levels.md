@@ -118,8 +118,7 @@ A sluice wheel that won't move isn't broken. It depends on the gates before it. 
 <summary><strong>Hints: the hidden puzzles</strong></summary>
 <div class="version-body" markdown="1">
 - **The three water gauges:** first learn which two gauges each wheel fills. After that it's only counting.
-- **The signal lamps** (up to version 0.0.1.1c): watch the keeper's lamp and tell the long flashes from the short ones.
-- **The model harbour** (from version 0.0.1.1d): barges only slide along their own length. Don't look at the golden one first. Look at what is in its way, and where that could go.
+- **The model harbour:** barges only slide along their own length. Don't look at the gilded one first. Look at what is in its way, and where that could go.
 - **The tide table:** turn each ring once and watch which other ring moves with it, and in which direction.
 </div>
 </details>
@@ -167,7 +166,7 @@ People who learned to live with winter, and wrote everything down.
 - Snow is quick to dig but pays little. Ice needs the pickaxe and pays better.
 - Put your tools away (4) to use a sled. Right click takes the rope so you can pull it uphill. It seats three.
 - With empty hands you can also make snowballs. Roll them bigger and build a snowman.
-- Ice makes sleds much faster, and your own feet much less reliable.
+- Ice makes sleds much faster, and your own feet much less reliable. Crouch and go slowly to get up an icy bank, or run down one and glide on over the snow.
 
 <details class="version" markdown="1">
 <summary><strong>Hint: the archive door</strong></summary>

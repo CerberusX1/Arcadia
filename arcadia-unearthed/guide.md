@@ -109,6 +109,7 @@ The names and looks change from level to level. In the Drowned Reach, these four
 - Each extra machine of the same type costs more, so **mix your types**.
 - **Turn the machine before you place it.** The outline on the ground shows where it will dig.
 - Interact with a placed machine to move it. While you hold it you can also **store it for free** or **sell it** for 60% of its price.
+- **More reach** makes the dig area longer and wider.
 - **Machine upgrades** (speed, reach, sharper blades and the rock drill) count for all your normal machines, but only on the level where you buy them.
 
 **When a machine stops,** it tells you why:
@@ -118,7 +119,7 @@ The names and looks change from level to level. In the Drowned Reach, these four
 - **It needs a slanted way down:** dig a ramp to it.
 - **Its area is finished:** move it.
 
-**Work lights** (250) keep a site bright at night. A **portable drop-off** (6,000) is a second place to sell, right next to where you dig.
+**Work lights** (250) switch themselves on in the evening and off in the morning. Hold E at a light to keep it always on, always off or automatic. A **portable drop-off** (6,000) is a second place to sell, right next to where you dig.
 
 ---
 
@@ -155,8 +156,9 @@ The [Level Guide]({{ '/arcadia-unearthed/levels/' | relative_url }}) has hints f
 
 ## Finding Your Way
 
-- **Map (M):** shows your camp, the drop-off, your machines and the places you've found out about. Click to set up to five markers of your own.
-- **Measuring:** press R on the map to measure a distance. Clues give you a direction and a distance, so this takes you straight to the right spot.
+- **Map (M):** shows your camp, the drop-off, your machines and the places you've found out about. A list beside it gives the distance and direction to each one. Click a line in the list to go there on the map, or click the map to set up to five markers of your own.
+- **Zoom:** use the mouse wheel, or LB and RB on a controller. Space (controller: Y) brings you back to where you are.
+- **Measuring:** press R on the map (controller: X) and point at a place to see how far it is from you. Click once to set another start, and once more for the end. Clues give you a direction and a distance, so this takes you straight to the right spot.
 - **Compass:** once you own it, it points to your markers.
 - **Chalk (X at a cave wall):** draw signs like "this way" or "dead end". You will want this on the island.
 - **Stuck in a hole?** The pause menu has an Unstuck button that puts you back at your tent.
@@ -200,7 +202,7 @@ Nothing here attacks you. The place itself is another matter.
 - **Falling hurts.** Up to about 4 metres is fine. From about 12 metres you wake up back at the start. Health comes back slowly.
 - **Swimming** is only possible on the island. Watch your breath: you start with 20 seconds. Flooded mazes have an air pocket under the roof.
 - **Sandstorms** slow you and your machines down. Shelter in the tent, a dig pit or the temple, or wait it out.
-- **Ice** is slippery. Take it slowly.
+- **Ice** is slippery. On an icy bank you slide back down, so crouch and go slowly for a better grip.
 
 ---
 
@@ -216,6 +218,7 @@ Up to 4 players can dig together, over the internet or a local network. Choose *
 **Good to know:**
 
 - Notes, objects and treasures count for everyone, no matter who finds them.
+- With shared money, everyone can use every fish tank. With their own money, players only use the tanks they placed.
 - Everyone needs the same version of the game.
 - To skip the night, everybody has to go to bed.
 - With the Friend call upgrade, press G to ask someone to bring you to them. They have to say yes.
@@ -232,7 +235,7 @@ These are the default controls. Keyboard and mouse controls can be changed under
 | Move / look | WASD / mouse | Left stick / right stick |
 | Dig, use the tool | Left mouse button | RT |
 | Interact | E | X |
-| Switch tools | Number keys or mouse wheel | D-pad |
+| Switch tools | Number keys or mouse wheel | D-pad left / right |
 | Jump | Space | A |
 | Crouch | Ctrl or C | B |
 | Sprint (once bought) | Left Shift | Press left stick |
@@ -240,7 +243,7 @@ These are the default controls. Keyboard and mouse controls can be changed under
 | First or third person | V | Press right stick |
 | Inventory | Tab | LB |
 | Journal | J | RB |
-| Map | M | LT |
+| Map | M | LT or D-pad up |
 | Photo mode | T | View button |
 | Chalk, at a cave wall | X | Hold X |
 | Friend call (co-op) | G | Hold D-pad up |
