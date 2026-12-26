@@ -1,5 +1,17 @@
 [
   {
+    "name": "Beta V0.0.1.1b",
+    "id": "beta-v0-0-1-1b",
+    "date": "2026-12-25",
+    "change_count": 3,
+    "highlights": [
+      "Lexi's jaw and cheek no longer stand sideways when the head is turned. The same is fixed for Vexa, Kirra and Sky.",
+      "Lexi and Vexa look at you while they talk, no longer past you.",
+      "No more hole behind the top step of the buried temple stairs in the Rootbound Sanctuary, the Frostbound Archive, the Thornveil Wilds and the Mirelight Fen. This works in saved games too."
+    ],
+    "changes": "- Lexi's jaw and cheek no longer stand sideways when the head is turned. The same is fixed for Vexa, Kirra and Sky.\n- Lexi and Vexa look at you while they talk, no longer past you.\n- No more hole behind the top step of the buried temple stairs in the Rootbound Sanctuary, the Frostbound Archive, the Thornveil Wilds and the Mirelight Fen. This works in saved games too."
+  },
+  {
     "name": "Beta V0.0.1.1a",
     "id": "beta-v0-0-1-1a",
     "date": "2026-12-25",
