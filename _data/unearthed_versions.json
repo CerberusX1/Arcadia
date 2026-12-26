@@ -1,5 +1,17 @@
 [
   {
+    "name": "Beta V0.0.1.1c",
+    "id": "beta-v0-0-1-1c",
+    "date": "2026-12-25",
+    "change_count": 10,
+    "highlights": [
+      "Deepcarved Halls: the long dark gap in the ground along the edge of the dig site is closed, in games you have already started too.",
+      "Playing together: when the group goes on to the next level, a friend's game no longer thinks that the temple and the puzzles there are solved already.",
+      "The great temples are locked behind their clues now, on every level. The wheels, stones, panels, capstans, lanterns and offerings at the door only move once all notes (on the island: all log pages) are found, and the desert dials only turn once all four tablets are read. The door tells you how many you have. In co-op a clue counts for everyone. Temples you have already opened stay open."
+    ],
+    "changes": "- Deepcarved Halls: the long dark gap in the ground along the edge of the dig site is closed, in games you have already started too.\n- Playing together: when the group goes on to the next level, a friend's game no longer thinks that the temple and the puzzles there are solved already.\n- The great temples are locked behind their clues now, on every level. The wheels, stones, panels, capstans, lanterns and offerings at the door only move once all notes (on the island: all log pages) are found, and the desert dials only turn once all four tablets are read. The door tells you how many you have. In co-op a clue counts for everyone. Temples you have already opened stay open.\n- Drowned Reach: the signal lamp puzzle is easier to read. Every flash of the keeper's lamp now makes the lamp it means flicker too, long and short flashes are easier to tell apart, and the clue and hints explain the rule.\n- The canvas of the tent only flaps when it is windy. In calm weather it is quiet, apart from a gust now and then.\n- Rootbound Sanctuary: the temple has turned round. Its door is on the far side of the dig site now, no longer right beside the stairs, so you have to dig your way to it.\n- The doorways of the round houses in the Rootbound Sanctuary stand on two posts again. One stone used to hang in the air.\n- Co-op: when the host goes on to the next level, the joined players come along. They used to be left behind in the main menu.\n- Sky blinks with both eyes now, and Lexi blinks at all. Their lids used to miss some of the eyeballs.\n- A caught fish starts a little further away and higher, and the mouse wheel (or the D-pad) only moves the fish while you hold it. It no longer turns through your tools."
+  },
+  {
     "name": "Beta V0.0.1.1b",
     "id": "beta-v0-0-1-1b",
     "date": "2026-12-25",
