@@ -1,5 +1,17 @@
 [
   {
+    "name": "Beta V0.0.1.1d",
+    "id": "beta-v0-0-1-1d",
+    "date": "2026-12-25",
+    "change_count": 14,
+    "highlights": [
+      "The map no longer locks you out. Clicks used to go to the game behind it, and after that no key worked any more. Esc, M and right click close it now, also after switching to another window.",
+      "The map has a new look: icons for everything, names that do not cover each other, and a panel that lists what is on the map, nearest first, with distance and direction. Click a line to go there on the map.",
+      "Zoom on the map: mouse wheel, + and - buttons, a zoom bar, or LB and RB on a controller. A button brings you back to where you are."
+    ],
+    "changes": "- The map no longer locks you out. Clicks used to go to the game behind it, and after that no key worked any more. Esc, M and right click close it now, also after switching to another window.\n- The map has a new look: icons for everything, names that do not cover each other, and a panel that lists what is on the map, nearest first, with distance and direction. Click a line to go there on the map.\n- Zoom on the map: mouse wheel, + and - buttons, a zoom bar, or LB and RB on a controller. A button brings you back to where you are.\n- Measuring is simple now: press R (controller: X) and point at a place to see how far it is from you. Click once to set another start and once more for the end.\n- Digging machines can be heard when they work on stone, for every player.\n- Work lights switch themselves on in the evening and off in the morning. Hold E at a light to change it to always on, off or automatic.\n- Drowned Reach: the signal lamp puzzle is gone. In its place is a new one, the model harbour.\n- Co-op with shared money: every player can use every fish tank, no matter who placed it. With own money a tank still belongs to the player who placed it.\n- Snow level: picking something up no longer puts a snowball in your hands as well.\n- Snow level: ice behaves like ice. Walk or run up an icy bank and your feet slip and you slide back down. Crouch and go slowly for a better grip. Run down it and you pick up a lot of speed and glide on over the snow below. The ice looks like ice now, too.\n- Snow level: the snow on the roofs no longer comes through the ceilings.\n- Digging machines: more reach makes the dig area wider as well as longer, and the outline you see when placing a machine shows the area it really works.\n- Special diggers: each upgrade level costs clearly more than the one before.\n- Controller: D-pad left and right go through the tools, D-pad up opens the map. D-pad down does nothing for now. Holding D-pad up still calls to a friend, and LT still opens the map."
+  },
+  {
     "name": "Beta V0.0.1.1c",
     "id": "beta-v0-0-1-1c",
     "date": "2026-12-25",
