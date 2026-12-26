@@ -115,9 +115,29 @@ Free camera, depth of field, filters and frames.
     <img src="{{ '/assets/img/unearthed/sky.jpg' | relative_url }}" alt="Sky, the storyteller of the Drowned Reach, at a wooden stall" loading="lazy">
     <figcaption><strong>The Drowned Reach</strong><br>Water. A city under a lake. Drain it to learn what happened to it.</figcaption>
   </figure>
+  <figure class="game-shot">
+    <img src="{{ '/assets/img/unearthed/guide-mountain.jpg' | relative_url }}" alt="A rocky mountain surrounded by pine trees" loading="lazy">
+    <figcaption><strong>The Deepcarved Halls</strong><br>Rock. Master builders shaped a whole mountain, and never finished their greatest hall.</figcaption>
+  </figure>
+  <figure class="game-shot">
+    <img src="{{ '/assets/img/unearthed/guide-snow.jpg' | relative_url }}" alt="A snowy valley with pine trees and patches of ice" loading="lazy">
+    <figcaption><strong>The Frostbound Archive</strong><br>Snow and ice. A people who lived with winter, and wrote everything down.</figcaption>
+  </figure>
+  <figure class="game-shot">
+    <img src="{{ '/assets/img/unearthed/guide-island.jpg' | relative_url }}" alt="A camp on a green island with palm trees" loading="lazy">
+    <figcaption><strong>The Hollowtide Grotto</strong><br>Island and caves. Somewhere in a maze of caves under a green island lies a pirate ship.</figcaption>
+  </figure>
+  <figure class="game-shot">
+    <img src="{{ '/assets/img/unearthed/guide-forest.jpg' | relative_url }}" alt="Thatched round houses in an autumn forest" loading="lazy">
+    <figcaption><strong>The Thornveil Wilds</strong><br>Autumn forest. An empty village, and a people who lit a lantern at every turning.</figcaption>
+  </figure>
+  <figure class="game-shot">
+    <img src="{{ '/assets/img/unearthed/guide-swamp.jpg' | relative_url }}" alt="A wooden boardwalk through a misty cypress swamp" loading="lazy">
+    <figcaption><strong>The Mirelight Fen</strong><br>Swamp. A town on stilts in the mist, where every window kept a lamp.</figcaption>
+  </figure>
 </div>
 
-More levels are in the works. Levels and pictures may change in the future.
+Tips and puzzle hints for every level are in the [Level Guide]({{ '/arcadia-unearthed/levels/' | relative_url }}). Levels and pictures may change in the future.
 
 ---
 
@@ -180,7 +200,7 @@ On first start, the game checks your PC and picks settings to match. You can cho
 | Jump / crouch / sprint | Space / Ctrl or C / Left Shift |
 | First or third person | V |
 | Flashlight | F |
-| Photo mode | K |
+| Photo mode | T |
 | Pause menu | Esc |
 
 Default controls may change in the future. Keyboard and mouse controls can be changed in the options. Controllers work in the game and in the menus.
