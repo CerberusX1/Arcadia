@@ -1,5 +1,17 @@
 [
   {
+    "name": "Beta V0.0.1.1f",
+    "id": "beta-v0-0-1-1f",
+    "date": "2026-12-26",
+    "change_count": 9,
+    "highlights": [
+      "Dustfall Temple has new models almost everywhere: the sandstone cliffs, arches and boulders, the ruins and the old village, the forecourt with its pillars and the broken god, the roads, pots and jars.",
+      "Inside the buried temple: new doors with a golden sun, dials, clue tablets, braziers, torches and altars, and rooms with things the people of Aurelia left behind.",
+      "The four digging machines of the camp are new models, and the Dawnbreaker is a beast of its own now: a great scarab."
+    ],
+    "changes": "- Dustfall Temple has new models almost everywhere: the sandstone cliffs, arches and boulders, the ruins and the old village, the forecourt with its pillars and the broken god, the roads, pots and jars.\n- Inside the buried temple: new doors with a golden sun, dials, clue tablets, braziers, torches and altars, and rooms with things the people of Aurelia left behind.\n- The four digging machines of the camp are new models, and the Dawnbreaker is a beast of its own now: a great scarab.\n- Everything you can dig up and sell was made anew: coins, gems, rings, goblets, the strongbox, paintings and more.\n- The gatehouse and the long stairs down into the dig site are built of worn, separate blocks now.\n- New grasses, reeds, shrubs and agaves, and better scarabs and scorpions.\n- The four gifts for the altars and the two lenses of the temples are new pieces, and the pyramids have real worn stone.\n- Tent shop: a new field cot, a quilted sleeping bag and two hand-woven rugs.\n- Fixed: the gold notch on the clue tablets was mirrored. It now counts from the left, like the dials at the temple doors."
+  },
+  {
     "name": "Beta V0.0.1.1e",
     "id": "beta-v0-0-1-1e",
     "date": "2026-12-25",
