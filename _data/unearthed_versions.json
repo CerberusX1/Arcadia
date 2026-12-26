@@ -1,5 +1,17 @@
 [
   {
+    "name": "Beta V0.0.1.1e",
+    "id": "beta-v0-0-1-1e",
+    "date": "2026-12-25",
+    "change_count": 8,
+    "highlights": [
+      "The great temple doors on Deepcarved Halls, Frostbound Archive, the island, the forest and the swamp can be opened again. Each of them waited for a note that lies behind the door itself. They only wait for the notes outside now.",
+      "The goal for finding notes counts only the ones you can reach before the door, and the notebook tells you when a door still waits for notes. Once all hidden puzzles are solved, the great door stands at the top of the notebook.",
+      "The hand wheels of the wheels and flames puzzle spin upright instead of tipping over."
+    ],
+    "changes": "- The great temple doors on Deepcarved Halls, Frostbound Archive, the island, the forest and the swamp can be opened again. Each of them waited for a note that lies behind the door itself. They only wait for the notes outside now.\n- The goal for finding notes counts only the ones you can reach before the door, and the notebook tells you when a door still waits for notes. Once all hidden puzzles are solved, the great door stands at the top of the notebook.\n- The hand wheels of the wheels and flames puzzle spin upright instead of tipping over.\n- The Hollowtide Grotto, The Thornveil Wilds and Mirelight Fen have their own side goals now: hidden puzzles and temples, places to visit, fish to catch, animals to photograph, machines and upgrades. The first three levels got their hidden temple as a side goal too.\n- Gems, jewellery and paintings can be found on the island and in the swamp, so every mission on the message board can be done there.\n- The thorn arch in front of the tent in The Thornveil Wilds is trimmed: you can walk through with nothing in your face.\n- The thin gap around the dig site in The Thornveil Wilds is closed; the sky no longer shows through.\n- The edge of Mirelight Fen lies inside the trees now, so you no longer walk out to where the swamp gets empty."
+  },
+  {
     "name": "Beta V0.0.1.1d",
     "id": "beta-v0-0-1-1d",
     "date": "2026-12-25",
