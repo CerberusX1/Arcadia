@@ -1,5 +1,17 @@
 [
   {
+    "name": "Beta V0.0.1.1a",
+    "id": "beta-v0-0-1-1a",
+    "date": "2026-12-25",
+    "change_count": 4,
+    "highlights": [
+      "The desert temple is no longer empty: people lived here once, and now you can see it. Every floor has its own rooms, with a kitchen, a weaving corner, a long table, beds, a room for the stars and more, 211 pieces in 21 new models.",
+      "New models around the camp: the market stall of the characters, the quest board, the stand for your statues, the hanging lantern and one of the supply crates.",
+      "The first sandstone formations of the desert are new, with real layers, cracks and rubble: the large butte and two of the boulders. The others follow."
+    ],
+    "changes": "- The desert temple is no longer empty: people lived here once, and now you can see it. Every floor has its own rooms, with a kitchen, a weaving corner, a long table, beds, a room for the stars and more, 211 pieces in 21 new models.\n- New models around the camp: the market stall of the characters, the quest board, the stand for your statues, the hanging lantern and one of the supply crates.\n- The first sandstone formations of the desert are new, with real layers, cracks and rubble: the large butte and two of the boulders. The others follow.\n- More new models for the first level are being made and come in the next small updates."
+  },
+  {
     "name": "Beta V0.0.1.1",
     "id": "beta-v0-0-1-1",
     "date": "2026-12-25",
