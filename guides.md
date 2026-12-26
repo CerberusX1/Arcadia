@@ -15,6 +15,28 @@ Whether you're installing your first Arcadia modlist or looking for information 
 
 ---
 
+## Our Game
+
+### Arcadia Unearthed
+
+The official guide to our own excavation game.
+
+**Available Documentation:**
+- Your first hour, step by step.
+- Tools, upgrades and digging machines.
+- Fishing, your camp and co-op.
+- All eight levels, with puzzle hints that never give the answer.
+- Full controls for keyboard, mouse and controller.
+
+**Go to the guides:**
+
+- [Overview →]({{ '/arcadia-unearthed/' | relative_url }})
+- [Official Guide →]({{ '/arcadia-unearthed/guide/' | relative_url }})
+- [Level Guide →]({{ '/arcadia-unearthed/levels/' | relative_url }})
+- [What's New →]({{ '/arcadia-unearthed/whats-new/' | relative_url }})
+
+---
+
 ## Skyrim
 
 ### Arcadia Everwild

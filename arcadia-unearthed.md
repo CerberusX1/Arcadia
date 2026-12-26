@@ -35,7 +35,7 @@ There is no combat. It's just you, your shovel, and a very big hole. Bring frien
 - **Controls:** Keyboard and mouse, or controller
 - **Engine:** Unreal Engine 5
 
-[Join our Discord for news](https://discord.gg/3UaP8ssBSv) · [What's new](#whats-new) · [System requirements](#system-requirements)
+[Official guide]({{ '/arcadia-unearthed/guide/' | relative_url }}) · [Join our Discord for news](https://discord.gg/3UaP8ssBSv) · [What's new](#whats-new) · [System requirements](#system-requirements)
 
 ---
 
