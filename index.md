@@ -18,7 +18,7 @@ Discover our custom modlists, explore new worlds, find helpful resources, and be
 
 **Out Now on [itch.io](https://cerberusx1.itch.io/arcadia-unearthed)**
 
-A relaxed excavation game made for the Arcadia community. Dig up buried sites, set up your machines and uncover the stories of lost civilizations, alone or with friends.
+A relaxed excavation game for PC. Dig up buried sites, set up your machines and uncover the stories of lost civilizations, alone or with friends.
 
 [Discover Arcadia Unearthed →]({{ '/arcadia-unearthed/' | relative_url }})
 

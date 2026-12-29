@@ -17,7 +17,7 @@ image: /assets/img/unearthed/keyart.jpg
 
 <img class="modlist-banner" style="max-width: 650px" src="{{ '/assets/img/unearthed/keyart.jpg' | relative_url }}" alt="Arcadia Unearthed key art: the game's logo above a sunlit desert temple, with a hat, satchel and shovel resting in the sand">
 
-**Arcadia Unearthed is our own game: a relaxed excavation adventure for PC, made for the Arcadia community.**
+**Arcadia Unearthed is our own game: a relaxed excavation adventure for PC.**
 
 Dig out a buried site, haul what you find to the drop-off, earn money, upgrade your gear and put digging machines to work. Under the sand, the roots and the water lie temples, treasures and the stories of people who are long gone.
 
