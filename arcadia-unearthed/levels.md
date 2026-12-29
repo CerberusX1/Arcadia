@@ -283,6 +283,6 @@ A gift sinks when you lay it down, and rises a little each time you lay one besi
 
 ---
 
-**Still stuck?** Read the carving a second time, ask the storyteller at your camp, or [ask on our Discord](https://discord.gg/3UaP8ssBSv).
+**Still stuck?** Read the carving a second time or ask the storyteller at your camp. If nothing helps, the [Strategy Guide]({{ '/arcadia-unearthed/answers/' | relative_url }}) has every answer. You can also [ask on our Discord](https://discord.gg/3UaP8ssBSv).
 
 [← Back to the Official Guide]({{ '/arcadia-unearthed/guide/' | relative_url }})

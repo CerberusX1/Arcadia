@@ -33,6 +33,7 @@ The official guide to our own excavation game.
 - [Overview →]({{ '/arcadia-unearthed/' | relative_url }})
 - [Official Guide →]({{ '/arcadia-unearthed/guide/' | relative_url }})
 - [Level Guide →]({{ '/arcadia-unearthed/levels/' | relative_url }})
+- [Strategy Guide (all answers) →]({{ '/arcadia-unearthed/answers/' | relative_url }})
 - [What's New →]({{ '/arcadia-unearthed/whats-new/' | relative_url }})
 
 ---
