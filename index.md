@@ -14,13 +14,13 @@ Discover our custom modlists, explore new worlds, find helpful resources, and be
 
 ---
 
-## Our Own Game: Arcadia Unearthed
+## Our Games
 
-**Out Now on [itch.io](https://cerberusx1.itch.io/arcadia-unearthed)**
+We make our own games too. Pick one to see what it's about.
 
-A relaxed excavation game for PC. Dig up buried sites, set up your machines and uncover the stories of lost civilizations, alone or with friends.
+{% include game-cards.html %}
 
-[Discover Arcadia Unearthed →]({{ '/arcadia-unearthed/' | relative_url }})
+[See all our games →]({{ '/games/' | relative_url }})
 
 ---
 

@@ -1,0 +1,12 @@
+<div class="games-grid">
+{% for game in site.data.games %}<a class="modlist-card game-card" href="{{ game.url | relative_url }}">
+<img src="{{ game.image | relative_url }}" alt="{{ game.alt }}">
+<div class="modlist-card-body">
+<span class="game-state game-state-{{ game.state }}">{{ game.label }}</span>
+<h3>{{ game.title }}</h3>
+<p class="game-facts">{{ game.genre }} · {{ game.players }}{% if game.platforms %} · {{ game.platforms }}{% endif %}</p>
+<p>{{ game.tagline }}</p>
+<span class="game-more">Go to {{ game.title }} &rarr;</span>
+</div>
+</a>
+{% endfor %}</div>

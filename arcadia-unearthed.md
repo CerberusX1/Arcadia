@@ -5,6 +5,8 @@ description: A relaxed first-person excavation game for Windows and Linux. Dig u
 image: /assets/img/unearthed/keyart.jpg
 ---
 
+<p class="games-back"><a href="{{ '/games/' | relative_url }}">&larr; All games</a></p>
+
 {% include unearthed-nav.html %}
 
 <p class="soon-banner"><a href="https://cerberusx1.itch.io/arcadia-unearthed">Out Now on itch.io</a></p>

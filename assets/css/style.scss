@@ -317,3 +317,18 @@ section .game-button:hover { background: #fff; color: #0a140e; }
   .version summary, .version-head { padding: 12px 14px; }
   .version-body { padding: 0 8px 6px 0; }
 }
+
+/* ---- Our Games (cards on the games page and the home page) ---- */
+.games-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; margin: 1.5rem 0; }
+.game-card { display: flex; flex-direction: column; background: rgba(0, 0, 0, 0.45); }
+.game-card .modlist-card-body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 16px 18px 18px; }
+section .game-card h3 { margin: 10px 0 4px; }
+section .game-card p { margin: 0 0 .75em; font-size: .9em; }
+section .game-card .game-facts { color: var(--muted); font-size: .75em; }
+.game-more { margin-top: auto; color: var(--neon); font-size: .9em; font-weight: 700; }
+.game-card:hover .game-more { color: #fff; }
+.game-card:focus-visible { outline: 2px solid var(--neon); outline-offset: 3px; }
+.game-state { padding: 2px 12px; border: 1px solid var(--neon); border-radius: 999px; background: var(--neon); color: #0a140e; font-size: .7em; font-weight: 700; letter-spacing: .06em; text-shadow: none; text-transform: uppercase; }
+.game-state-alpha { border-color: var(--gold); background: var(--gold); }
+.game-state-planned { border-color: var(--muted); background: transparent; color: var(--text); }
+section .games-back { margin: 0 0 .75rem; font-size: .85em; }

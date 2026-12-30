@@ -1,0 +1,37 @@
+# One entry per game. The games page and the home page are built from this list, in this order.
+# To add a game: add its picture to assets/img/games, create its page, then add it here.
+# state: out, alpha or planned (sets the colour of the label)
+
+- title: Arcadia Unearthed
+  url: /arcadia-unearthed/
+  image: /assets/img/unearthed/keyart.jpg
+  alt: "Arcadia Unearthed key art: a sunlit desert temple with a hat, satchel and shovel in the sand"
+  state: out
+  label: Out now
+  genre: Excavation and puzzles
+  players: 1 to 4 players
+  platforms: Windows and Linux
+  tagline: A relaxed excavation game. Dig up buried sites, set up your machines and uncover the stories of lost civilizations, alone or with friends.
+  itch: https://cerberusx1.itch.io/arcadia-unearthed
+
+- title: Be Good
+  url: /be-good/
+  image: /assets/img/games/be-good.jpg
+  alt: "Be Good key art: a piggy bank and a broken mug on a dark floor, with the babysitter standing in the lit doorway"
+  state: alpha
+  label: Early alpha
+  genre: First-person horror
+  players: 1 to 4 players
+  platforms: Windows
+  tagline: Smash the house. Feed the pig. Don't let the babysitter catch you.
+  itch: https://cerberusx1.itch.io/be-good
+
+- title: After The Storm
+  url: /after-the-storm/
+  image: /assets/img/games/after-the-storm.svg
+  alt: "After The Storm: a small raft on a calm sea at sunrise, with the last storm clouds pulling away"
+  state: planned
+  label: Planned
+  genre: Ocean survival
+  players: Alone or together
+  tagline: The storm that ruled the ocean is over. Start with a small raft and find out what it left behind.

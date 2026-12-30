@@ -15,7 +15,7 @@ Whether you're installing your first Arcadia modlist or looking for information 
 
 ---
 
-## Our Game
+## Our Games
 
 ### Arcadia Unearthed
 
