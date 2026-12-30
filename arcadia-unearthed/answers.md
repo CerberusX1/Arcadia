@@ -213,14 +213,25 @@ Find all five notes first. The wheels are counted by the notches on their posts.
 Level 4
 
 <details class="version" markdown="1">
-<summary><strong>Answer: the sealed door</strong></summary>
+<summary><strong>Answer: the outer doors and the sealed door</strong></summary>
 <div class="version-body" markdown="1">
-Find all the notes first. You face the door. Put the stones on the plates like this:
+**The outer doors (three vessels of sand).** You face the doors. Vessel 1 is the big one on the left, vessel 2 the big one on the right, vessel 3 the small one next to it. All three must run empty at the same moment. Open **vessel 1 first**, then watch the count of its measures (look at it, or count the rings):
 
-- **Far left:** the stone with **4** notches
-- **Near left:** the stone with **1** notch
-- **Near right:** the stone with **5** notches
-- **Far right:** the stone with **2** notches
+- **Easy:** open vessel 2 when vessel 1 has **3** measures left, and vessel 3 when it has **1** left.
+- **Medium:** open vessel 2 when vessel 1 has **5** measures left, and vessel 3 when it has **3** left.
+- **Hard:** the small vessel runs at half speed. Open vessel 3 when vessel 1 has **10** measures left, and vessel 2 when it has **7** left.
+
+Went wrong? Wait until the sand is back in its vessels and start again.
+
+**The sealed door inside (the great balance).** Find all the notes first. You face the door. Count the six plates from left to right and lay the stones on them by their notches:
+
+| Plate | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| **Easy** | 1 | empty | 5 | 4 | 2 | empty |
+| **Medium** | 5 | 1 | 4 | 3 | 9 | empty |
+| **Hard** | 1 | 7 | 9 | 3 | 4 | 5 |
+
+Other ways to balance the beam work as well, as long as every stone lies on a plate.
 </div>
 </details>
 

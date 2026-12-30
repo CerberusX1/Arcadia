@@ -201,6 +201,7 @@ Nothing here attacks you. The place itself is another matter.
 
 - **Falling hurts.** Up to about 4 metres is fine. From about 12 metres you wake up back at the start. Health comes back slowly.
 - **Swimming** is only possible on the island. Watch your breath: you start with 20 seconds. Flooded mazes have an air pocket under the roof.
+- **Cave-ins** bury you, and you wake up at the start. A roof that gets too wide comes down: sand falls at once, dirt holds a small shelf, rock holds a cave about six metres wide. When you read that the roof is cracking, get out or leave a pillar standing.
 - **Sandstorms** slow you and your machines down. Shelter in the tent, a dig pit or the temple, or wait it out.
 - **Ice** is slippery. On an icy bank you slide back down, so crouch and go slowly for a better grip.
 
