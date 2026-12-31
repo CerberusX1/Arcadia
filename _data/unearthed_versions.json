@@ -1,5 +1,15 @@
 [
   {
+    "name": "Beta V0.0.2.0b",
+    "id": "beta-v0-0-2-0b",
+    "date": "2026-12-30",
+    "change_count": 1,
+    "highlights": [
+      "Fixed: in the laptop's Wardrobe your character's arms could go through the body when you had a tool in your hand. The character now stands relaxed with empty hands while you choose your look."
+    ],
+    "changes": "- Fixed: in the laptop's Wardrobe your character's arms could go through the body when you had a tool in your hand. The character now stands relaxed with empty hands while you choose your look."
+  },
+  {
     "name": "Beta V0.0.2.0a",
     "id": "beta-v0-0-2-0a",
     "date": "2026-12-30",
