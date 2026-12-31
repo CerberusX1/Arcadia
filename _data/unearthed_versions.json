@@ -1,5 +1,17 @@
 [
   {
+    "name": "Beta V0.0.2.0a",
+    "id": "beta-v0-0-2-0a",
+    "date": "2026-12-30",
+    "change_count": 10,
+    "highlights": [
+      "New: the map has coordinates. A grid lies over it, with numbers along the edge: E is how many metres east, N how many metres north. The lines get closer together as you zoom in.",
+      "The map shows the coordinates of the place you point at and your own, and your own always stand at the top of the screen while you walk. They are the same for everybody, so you can tell a friend exactly where something is.",
+      "Measuring on the map: leave a marker right where you measured to, with F, a press of the right stick, or the new button under the list. The same again takes it away."
+    ],
+    "changes": "- New: the map has coordinates. A grid lies over it, with numbers along the edge: E is how many metres east, N how many metres north. The lines get closer together as you zoom in.\n- The map shows the coordinates of the place you point at and your own, and your own always stand at the top of the screen while you walk. They are the same for everybody, so you can tell a friend exactly where something is.\n- Measuring on the map: leave a marker right where you measured to, with F, a press of the right stick, or the new button under the list. The same again takes it away.\n- Joining a friend: when you and the host have different versions of the game, the list and the message say so now, instead of \"pending connection failure\". If a connection doesn't get through, the game tries again by itself another way.\n- The hidden reward diggers, the pumps and the island machines can be picked up and moved again. They are solid now too, so you no longer walk through them.\n- Options, Sound: the sliders under \"Each kind of sound\" and the one for the music bass can be dragged again.\n- Launcher 2.1.0: Options has a new button, \"Move game...\", that moves the game to another folder or drive.\n- Launcher 2.1.0: updates also work on PCs that show \"the remote name could not be resolved\", and the launcher always opens, even when a small file of it is missing.\n- Launcher 2.1.0: Options has a button that downloads the new repair tool and opens it. Options can also be reached when an update went wrong.\n- New: Arcadia Repair, a small program of its own. It repairs a game, launcher or setup that no longer starts, brings back missing icons and files, and can uninstall the game. Your saves are kept."
+  },
+  {
     "name": "Beta V0.0.2.0",
     "id": "beta-v0-0-2-0",
     "date": "2026-12-30",
