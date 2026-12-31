@@ -332,3 +332,22 @@ section .game-card .game-facts { color: var(--muted); font-size: .75em; }
 .game-state-alpha { border-color: var(--gold); background: var(--gold); }
 .game-state-planned { border-color: var(--muted); background: transparent; color: var(--text); }
 section .games-back { margin: 0 0 .75rem; font-size: .85em; }
+
+/* ---- Maps with numbers in the strategy guide ---- */
+.guide-map-box { max-width: 760px; margin: 1.2rem auto; }
+.guide-map-box figcaption { margin-top: 6px; color: var(--muted); font-size: .85em; text-align: center; }
+.guide-map { position: relative; overflow: hidden; border-radius: 10px; line-height: 0; }
+.guide-map img, .guide-map svg { display: block; width: 100%; height: auto; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
+.pin { display: inline-block; min-width: 22px; height: 22px; padding: 0 4px; border: 2px solid #fff; border-radius: 999px; background: #444; color: #fff; font: 700 12px/18px system-ui, sans-serif; text-align: center; text-shadow: none; box-sizing: border-box; }
+.guide-map .pin { position: absolute; transform: translate(-50%, -50%); box-shadow: 0 1px 5px rgba(0, 0, 0, .8); }
+.pin-tab { background: #8a5a00; }
+.pin-door { background: #b3261e; }
+.pin-note { background: #1c5fa8; }
+.pin-obj { background: #24733a; }
+.pin-puz { background: #6d3bb0; }
+.pin-camp { border-color: #14100a; background: #ffc857; color: #14100a; }
+.cave-t { fill: #cfe6f2; font: 600 20px system-ui, sans-serif; text-anchor: middle; }
+
+@media (max-width: 480px) {
+  .guide-map .pin { min-width: 16px; height: 16px; padding: 0 2px; border-width: 1px; font-size: 10px; line-height: 14px; }
+}
